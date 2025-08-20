@@ -1,0 +1,37 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .detective-card {
+    @apply bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 border border-gray-200;
+  }
+  
+  .detective-button {
+    @apply bg-detective-600 hover:bg-detective-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .detective-button-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .puzzle-box {
+    @apply bg-gradient-to-br from-detective-50 to-detective-100 border-2 border-detective-200 rounded-lg p-6;
+  }
+  
+  .scene-text {
+    @apply font-detective text-lg leading-relaxed text-gray-700 mb-4;
+  }
+  
+  .question-text {
+    @apply font-semibold text-detective-800 text-lg mb-4;
+  }
+}
